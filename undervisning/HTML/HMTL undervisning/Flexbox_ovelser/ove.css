@@ -2,7 +2,7 @@ body {
   display: flex;
   flex-direction: column;
   margin: 0; /* Fjerner standard margin, siden fylles ut*/
-  background-color: red;
+  background-color: beige;
 }
 
 /*Her er den ytterste boksen som holder header, content og footer. */
