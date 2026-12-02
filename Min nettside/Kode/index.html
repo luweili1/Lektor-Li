@@ -1,21 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="no">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lulu</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Oi&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="navbar.css" />
+    <title>Lulu - Hjem</title>
+    <link rel="stylesheet" href="styletest.css" />
   </head>
 
   <body>
+    <!-- Navigasjonsmeny -->
     <div class="navbar">
       <ul class="nav-list">
         <li class="nav-item"><a href="index.html">Hjem</a></li>
@@ -27,37 +20,52 @@
       </ul>
     </div>
 
-    <div class="hero">
-      <div class="navn">
-        <p>Hei på deg! Jeg heter</p>
-        <h2>Luwei</h2>
-        <div class="hero-button">
-          <button aria-label="Minimize"></button>
-          <button aria-label="Maximize" ></button>
+    <!-- Hovedinnhold -->
+    <main class="desktop">
+      <div class="window">
+        <!-- Blå tittellinje -->
+        <div class="title-bar">
+          <div class="title-bar-text">Velkommen.exe</div>
 
+          <div class="title-bar-controls">
+            <button aria-label="Minimize">_</button>
+            <button aria-label="Maximize">□</button>
+            <button aria-label="Close">×</button>
+          </div>
         </div>
 
-        <div class="ommeg">
+        <!-- Innhold i vinduet -->
+        <div class="window-body">
+          <p>Hei på deg! Jeg heter</p>
+
+          <h1>Luwei!</h1>
+
           <p>
-            Velkommen til min digitale portefølje! Her kan du bli bedre kjent
-            med meg, se mine prosjekter, se timeplanen min eller få litt tips på
-            bøker og filmer.
+            Velkommen til nettsiden min. Her kan du bli bedre kjent med meg, se
+            mine prosjekter, timeplanen min, bildegalleriet mitt eller få litt
+            tips til bøker og filmer.
           </p>
+
+          <!-- Progress bar -->
+          <p class="loading-text">Nettsiden laster...</p>
+
+          <div class="progress-indicator">
+            <span class="progress-indicator-bar"> </span>
+          </div>
         </div>
       </div>
+    </main>
 
-    </div>
-
-    <div class="footer">
+    <!-- Footer -->
+    <footer class="footer">
       <h3>Kontakt meg:</h3>
-      <a
-        href="mailto:luwei.li@osloskolen.no
-         ?subject=Saying%20hello%20from%20GFG"
-      >
+
+      <a href="mailto:luwei.li@osloskolen.no">
         E-post: luwei.li@osloskolen.no
       </a>
+
       <p>Telefon: 955 28 016</p>
       <p>Postkode: 0172 Oslo</p>
-    </div>
+    </footer>
   </body>
 </html>
