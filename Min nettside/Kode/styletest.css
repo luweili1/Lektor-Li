@@ -1,0 +1,174 @@
+/* GENERELT */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #008080;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVIGASJON */
+
+.navbar {
+  background-color: #c0c0c0;
+  padding: 5px;
+  border-bottom: 2px solid white;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  padding: 8px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: black;
+  padding: 6px 10px;
+  display: block;
+}
+
+.nav-item a:hover {
+  background-color: #000080;
+  color: white;
+}
+
+/* DESKTOP */
+
+.desktop {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* WINDOWS-VINDU */
+
+.window {
+  width: 600px;
+  background-color: #c0c0c0;
+  border: 2px solid;
+  border-color: white #404040 #404040 white;
+  padding: 3px;
+  box-shadow: 2px 2px black;
+}
+
+/* TITTELLINJE */
+
+.title-bar {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: white;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.title-bar-controls {
+  display: flex;
+  gap: 3px;
+}
+
+.title-bar-controls button {
+  width: 22px;
+  height: 22px;
+  background-color: #c0c0c0;
+  border: 2px solid;
+  border-color: white #404040 #404040 white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* VINDUINNHOLD */
+
+.window-body {
+  padding: 40px;
+  color: black;
+  line-height: 1.6;
+}
+
+.window-body h1 {
+  font-size: 55px;
+  color: #000080;
+  margin: 10px 0 20px;
+}
+
+/* PROGRESS BAR */
+
+.loading-text {
+  margin-top: 30px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.progress-indicator {
+  display: flex;
+  gap: 3px;
+  height: 20px;
+  padding: 3px;
+  border: 2px solid;
+  border-color: #808080 white white #808080;
+  background-color: #c0c0c0;
+  overflow: hidden;
+}
+
+.progress-indicator-bar {
+  display: block;
+  background-color: #000080;
+  height: 100%;
+}
+
+/* FOOTER */
+
+.footer {
+  background-color: #c0c0c0;
+  border-top: 2px solid white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 13px;
+}
+
+.footer a {
+  color: black;
+  text-decoration: none;
+}
+
+/* MOBIL */
+
+@media (max-width: 700px) {
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .desktop {
+    padding: 15px;
+  }
+
+  .window {
+    width: 100%;
+  }
+
+  .window-body {
+    padding: 25px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
