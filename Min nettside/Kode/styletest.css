@@ -1,5 +1,3 @@
-/* GENERELT */
-
 * {
   margin: 0;
   padding: 0;
@@ -8,14 +6,14 @@
 }
 
 body {
-  background-image: url('Windows4.jpg');
+  background-image: url("Windows4.jpg");
   background-size: cover;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
-/* NAVIGASJON */
+/* Navbar*/
 
 .navbar {
   background-color: #c0c0c0;
@@ -40,7 +38,7 @@ body {
 }
 
 .nav-item a:hover {
-  background-color: #000080;
+  background-color: rgb(34, 34, 34);
   color: white;
 }
 
@@ -174,8 +172,6 @@ body {
   transform: scale(1.1);
   filter: grayscale(0%);
 }
-
-
 
 .footer a {
   color: #447446;

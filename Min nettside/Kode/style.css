@@ -34,6 +34,7 @@
 .nav-item a {
   text-decoration: none;
   color: black;
+  cursor: pointer;
 }
 
 .nav-item a:hover {
