@@ -63,6 +63,25 @@ body {
   box-shadow: 2px 2px black;
 }
 
+.window-movie {
+  width: 90%;
+  height: 600px;
+  background-color: #c0c0c0;
+  border: 2px solid;
+  border-color: white #404040 #404040 white;
+  box-shadow: 2px 2px black;
+  display: flex;
+  flex-direction: column;
+}
+
+.window-body-movies {
+  padding: 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex: 1;
+}
+
+
 /* TITTELLINJE */
 
 .title-bar {
@@ -105,6 +124,12 @@ body {
   margin: 10px 0 20px;
 }
 
+.window-body img {
+  width: 50%;
+  height: 15%;
+}
+
+
 /* PROGRESS BAR */
 
 .loading-text {
@@ -131,6 +156,9 @@ body {
   width: 40%;
 }
 
+.desktop {
+  flex: 1;
+}
 /* FOOTER */
 
 .footer {
@@ -158,8 +186,8 @@ body {
 }
 
 .gallery img {
-  width: 150px;
-  height: 220px;
+  width: 15%;
+  aspect-ratio: 2 / 3;
   object-fit: cover;
   padding: 5px;
   transition:
@@ -174,6 +202,6 @@ body {
 }
 
 .footer a {
-  color: #447446;
+  color: black;
   text-decoration: none;
 }
